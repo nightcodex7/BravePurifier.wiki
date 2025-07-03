@@ -492,3 +492,8 @@ Debloat this option? [Y/n]: y
 
 Do you want to set Google as the default search engine? (Otherwise, it will remain unchanged) [y/N]: n
 ```
+
+## 🚀 Cross-Platform Support
+
+- **Linux**: Full support for all major distributions.
+- **Windows**: Support coming soon! Windows compatibility is a work in progress and will be available in a future release.

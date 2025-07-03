@@ -17,6 +17,11 @@
 - **[Contributing](Contributing)** - How to contribute to the project
 - **[Changelog](Changelog)** - Version history and updates
 
+## 🚀 Cross-Platform Support
+
+- **Linux**: Full support for all major distributions.
+- **Windows**: Support coming soon! Windows compatibility is a work in progress and will be available in a future release.
+
 ## 📖 About BravePurifier
 
 BravePurifier is a comprehensive script that not only installs Brave Browser but also applies maximum privacy hardening with zero bloat. It's designed for privacy-conscious users who want maximum protection with minimal effort.

@@ -353,6 +353,11 @@ Each group or option covers a set of related features. Answer 'y' to debloat all
 **Q: What does each group/option include?**
 A: See the Home or Configuration page for a full list of what each group/option covers.
 
+## 🚀 Cross-Platform Support
+
+- **Linux**: Full support for all major distributions.
+- **Windows**: Support coming soon! Windows compatibility is a work in progress and will be available in a future release.
+
 ---
 
 *Don't see your question here? Check the [Troubleshooting](Troubleshooting) page or create an issue on GitHub.*
